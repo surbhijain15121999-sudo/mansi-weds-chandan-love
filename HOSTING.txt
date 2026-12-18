@@ -1,0 +1,11 @@
+Chandan & Mansi | Static wedding invitation
+
+Extract the ZIP and upload its contents together, keeping index.html at the root of your hosting folder. Preserve filenames and capitalization. No build, database or server-side code is needed.
+
+For WhatsApp and social previews, replace all three occurrences of
+https://chandan-mansi-garden-7k4m.electsnipe32768.chatgpt.site/
+in index.html with your public HTTPS address, including the trailing slash and any subfolder. Keep cm-share.jpg beside index.html.
+
+The CSS and some JavaScript are inline in index.html. Additional scripts are in details.js and celebration.js. All artwork, masks, music, the preview image and Great Vibes with its license are included. Bickham Script Pro is used when installed locally. Google Maps requires internet access.
+
+For local testing, run python3 -m http.server 8000 in the extracted folder and open http://localhost:8000/ in a browser.

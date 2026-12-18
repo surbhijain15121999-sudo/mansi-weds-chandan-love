@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<defs><g id="rail" fill="#c79543" stroke="#c79543" stroke-width="2.5">
+<path fill="none" d="M12 30V12H108M132 12H210M27 12V27H12"/>
+<path d="M113 12l7-6 7 6-7 6zM6 12l6-6 6 6-6 6z"/>
+</g></defs>
+<use href="#rail"/><use href="#rail" transform="rotate(90 120 120)"/><use href="#rail" transform="rotate(180 120 120)"/><use href="#rail" transform="rotate(270 120 120)"/>
+</svg>
